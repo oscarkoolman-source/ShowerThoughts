@@ -5,8 +5,8 @@
   {
    "say": "Is Thor",
    "bg": "storm",
-   "text": "IS *THOR*|REALLY DEAD?",
-   "ts": 160,
+   "text": "SPOILERS!|IS *THOR*|REALLY DEAD?",
+   "ts": 138,
    "art": [
     {
      "k": "viking",
@@ -124,8 +124,8 @@
   {
    "say": "Then he",
    "bg": "storm",
-   "text": "*TONY'S*|FACE",
-   "ts": 180,
+   "text": "IT'S|*TONY*",
+   "ts": 200,
    "art": [
     {
      "k": "man",

@@ -82,8 +82,14 @@
      "k": "brothers",
      "y": 1500,
      "s": 1.05,
-     "at": "two",
-     "in": "rise"
+     "in": "rise",
+     "do": [
+      [
+       "two",
+       "shake",
+       0.5
+      ]
+     ]
     }
    ]
   },
@@ -125,7 +131,7 @@
   {
    "say": "One says",
    "bg": "ember",
-   "text": "\"GOD HAVE|*MERCY*\"",
+   "text": "\"GOD HAVE|*MERCY\"*",
    "ts": 170,
    "art": [
     {
@@ -317,9 +323,9 @@
     },
     {
      "k": "gamepad",
-     "x": 790,
-     "y": 1400,
-     "s": 0.75,
+     "x": 750,
+     "y": 1420,
+     "s": 0.68,
      "at": "changes",
      "in": "right"
     }

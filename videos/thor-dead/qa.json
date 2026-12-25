@@ -1,0 +1,78 @@
+{
+ "pass": true,
+ "sha256": "7e3c75a04a0a6247ab53b105fd6f51c4b77c77a6df5ff3beed46e65c7bddf3f9",
+ "title": "Is Thor Really Dead in Avengers: Doomsday? (Spoilers) | elevenlabs.io",
+ "checks": [
+  {
+   "name": "size 1080×1920",
+   "pass": true,
+   "got": "1080×1920"
+  },
+  {
+   "name": "30 fps",
+   "pass": true,
+   "got": "30/1"
+  },
+  {
+   "name": "under 60 s",
+   "pass": true,
+   "got": 34.6
+  },
+  {
+   "name": "ends just after the voice",
+   "pass": true,
+   "got": "34.6 against 32.992653"
+  },
+  {
+   "name": "under 95 MB",
+   "pass": true,
+   "got": 18631137
+  },
+  {
+   "name": "has sound",
+   "pass": true
+  },
+  {
+   "name": "script within budget",
+   "pass": true,
+   "got": 458
+  },
+  {
+   "name": "three sources or more",
+   "pass": true,
+   "got": 3
+  },
+  {
+   "name": "says it is unofficial",
+   "pass": true
+  },
+  {
+   "name": "title",
+   "pass": true,
+   "got": "Is Thor Really Dead in Avengers: Doomsday? (Spoilers) | elevenlabs.io"
+  },
+  {
+   "name": "description with a source and AI voice note",
+   "pass": true,
+   "got": 700
+  },
+  {
+   "name": "no black gaps",
+   "pass": true
+  },
+  {
+   "name": "nothing stands still for 2.5 s",
+   "pass": true
+  },
+  {
+   "name": "voice is loud enough",
+   "pass": true,
+   "got": -19.4
+  },
+  {
+   "name": "the voice says the script",
+   "pass": true,
+   "got": "0.964 Odinforce, Doctor seemed"
+  }
+ ]
+}

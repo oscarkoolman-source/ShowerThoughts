@@ -206,7 +206,7 @@
     {
      "k": "fungus",
      "y": 1380,
-     "s": 1.3,
+     "s": 1.0,
      "in": "rise",
      "sway": 3,
      "do": [
@@ -265,7 +265,7 @@
   },
   {
    "say": "Then sun",
-   "bg": "desert",
+   "bg": "warm",
    "text": "*SUN*|AND AIR",
    "ts": 185,
    "art": [
