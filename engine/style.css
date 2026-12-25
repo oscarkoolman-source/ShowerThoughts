@@ -1,0 +1,18 @@
+@font-face{font-family:Shrikhand;src:url(assets/fonts/shrikhand-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:block}
+@font-face{font-family:Figtree;src:url(assets/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:block}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#170F3A}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+.clip{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden}
+.in{position:absolute;inset:0;overflow:hidden}
+.art{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+.type{position:absolute;inset:0;pointer-events:none}
+.tx{position:absolute;white-space:nowrap}
+.dis,.fd{font-family:Shrikhand;font-weight:400;letter-spacing:.005em}
+.sup,.fs{font-family:Figtree;font-weight:750;letter-spacing:-.01em}
+.m{display:inline-block;overflow:hidden;padding:.16em .12em .22em;margin:-.16em -.12em -.22em;vertical-align:top}
+.free .m{overflow:visible}
+.w{display:inline-block;transform-origin:50% 60%}
+@font-face{font-family:Anton;src:url(assets/fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:block}
+.kit .dis,.kit .fd{font-family:Anton;letter-spacing:.012em;text-transform:uppercase}
+.kit .tx{text-shadow:0 6px 0 rgba(0,0,0,.55)}

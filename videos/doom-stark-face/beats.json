@@ -1,0 +1,392 @@
+{
+ "accent": "#7CF29A",
+ "seed": 9,
+ "beats": [
+  {
+   "say": "Spoilers for",
+   "bg": "ember",
+   "text": "*SPOILERS*|AHEAD",
+   "ts": 190,
+   "art": [
+    {
+     "k": "ticket",
+     "x": 540,
+     "y": 1150,
+     "s": 1.4,
+     "in": "drop",
+     "sway": 8,
+     "do": [
+      [
+       "Doomsday",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Why does",
+   "bg": "doom",
+   "text": "WHY THE|*SAME FACE?*",
+   "ts": 160,
+   "art": [
+    {
+     "k": "split",
+     "x": 540,
+     "y": 1290,
+     "s": 1.25,
+     "in": "pop",
+     "do": [
+      [
+       "face",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "When Thor",
+   "bg": "storm",
+   "text": "THE MASK|*COMES OFF*",
+   "ts": 160,
+   "art": [
+    {
+     "k": "man",
+     "x": 540,
+     "y": 1240,
+     "s": 1.35,
+     "in": "none",
+     "shirt": "#0C3A2B",
+     "scar": 1
+    },
+    {
+     "k": "mask",
+     "x": 540,
+     "y": 1190,
+     "s": 1.35,
+     "in": "none",
+     "do": [
+      [
+       "mask",
+       "right",
+       0.7
+      ]
+     ]
+    },
+    {
+     "k": "hammer",
+     "x": 230,
+     "y": 1500,
+     "s": 0.8,
+     "r": -24,
+     "at": "rips",
+     "in": "left"
+    }
+   ]
+  },
+  {
+   "say": "He thinks",
+   "bg": "night",
+   "text": "HIS DEAD|*FRIEND?*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "man",
+     "x": 540,
+     "y": 1240,
+     "s": 1.4,
+     "core": 1,
+     "shirt": "#8C2B2B",
+     "in": "fade",
+     "do": [
+      [
+       "friend",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Did Doom",
+   "bg": "doom",
+   "text": "DID HE|*STEAL IT?*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "man",
+     "x": 300,
+     "y": 1200,
+     "s": 0.86,
+     "core": 1,
+     "shirt": "#8C2B2B",
+     "in": "left",
+     "do": [
+      [
+       "steal",
+       "hide",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "mask",
+     "x": 770,
+     "y": 1200,
+     "s": 0.95,
+     "in": "right",
+     "do": [
+      [
+       "face",
+       "grow",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In a flashback",
+   "bg": "warm",
+   "text": "THE|*FLASHBACK*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "frame",
+     "x": 540,
+     "y": 1180,
+     "s": 1.35,
+     "in": "drop",
+     "sway": 3,
+     "do": [
+      [
+       "scars",
+       "grow",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "he already",
+   "bg": "warm",
+   "text": "HE *ALREADY*|LOOKS LIKE TONY",
+   "ts": 124,
+   "art": [
+    {
+     "k": "man",
+     "x": 540,
+     "y": 1240,
+     "s": 1.35,
+     "shirt": "#1E7A50",
+     "in": "rise",
+     "do": [
+      [
+       "Tony",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So is he",
+   "bg": "space",
+   "text": "ANOTHER|*UNIVERSE?*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "planet",
+     "x": 290,
+     "y": 1080,
+     "s": 1.0,
+     "in": "left"
+    },
+    {
+     "k": "planet",
+     "x": 790,
+     "y": 1330,
+     "s": 1.0,
+     "in": "right",
+     "c": "#1E7A50",
+     "l": "#7CF29A",
+     "do": [
+      [
+       "universe",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The film calls",
+   "bg": "doom",
+   "text": "*VICTOR*|VON DOOM",
+   "ts": 180,
+   "art": [
+    {
+     "k": "mask",
+     "x": 640,
+     "y": 1260,
+     "s": 1.25,
+     "in": "rise",
+     "do": [
+      [
+       "family",
+       "slideL",
+       0.6
+      ]
+     ]
+    },
+    {
+     "k": "frame",
+     "x": 850,
+     "y": 1440,
+     "s": 0.62,
+     "at": "family",
+     "in": "pop"
+    },
+    {
+     "k": "planet",
+     "x": 850,
+     "y": 980,
+     "s": 0.55,
+     "at": "world",
+     "in": "pop",
+     "c": "#1E7A50",
+     "l": "#7CF29A"
+    }
+   ]
+  },
+  {
+   "say": "He even",
+   "bg": "ember",
+   "text": "*THOUSANDS*|OF TONYS",
+   "ts": 160,
+   "art": [
+    {
+     "k": "masks",
+     "x": 540,
+     "y": 1240,
+     "s": 1.0,
+     "at": "killed",
+     "in": "none",
+     "sway": 0,
+     "do": [
+      [
+       "Tony",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So why",
+   "bg": "storm",
+   "text": "SO *WHY?*",
+   "ts": 210,
+   "art": [
+    {
+     "k": "split",
+     "x": 540,
+     "y": 1280,
+     "s": 1.25,
+     "in": "pop",
+     "do": [
+      [
+       "never",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The film never",
+   "bg": "night",
+   "text": "IT NEVER|*TELLS US*",
+   "ts": 164,
+   "art": [
+    {
+     "k": "q",
+     "x": 540,
+     "y": 1180,
+     "s": 1.35,
+     "in": "slam",
+     "c": "#7CF29A",
+     "sway": 6
+    }
+   ]
+  },
+  {
+   "say": "Then right",
+   "bg": "desert",
+   "text": "*ANOTHER*|TONY LANDS",
+   "ts": 160,
+   "art": [
+    {
+     "k": "pod",
+     "x": 560,
+     "y": 1180,
+     "s": 1.4,
+     "r": 24,
+     "in": "drop",
+     "at": "another",
+     "do": [
+      [
+       "lands",
+       "shake",
+       0.9
+      ]
+     ]
+    },
+    {
+     "k": "planet",
+     "x": 540,
+     "y": 2000,
+     "s": 2.6,
+     "in": "none",
+     "c": "#7A3420",
+     "l": "#C46A2A",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "So what",
+   "bg": "storm",
+   "text": "WHEN THEY|*MEET?*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "mask",
+     "x": 290,
+     "y": 1220,
+     "s": 0.95,
+     "in": "left"
+    },
+    {
+     "k": "man",
+     "x": 790,
+     "y": 1240,
+     "s": 0.95,
+     "core": 1,
+     "shirt": "#8C2B2B",
+     "in": "right"
+    },
+    {
+     "k": "q",
+     "x": 540,
+     "y": 1620,
+     "s": 0.62,
+     "at": "meet",
+     "in": "pop"
+    }
+   ]
+  }
+ ]
+}

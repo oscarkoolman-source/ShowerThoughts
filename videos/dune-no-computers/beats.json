@@ -1,0 +1,403 @@
+{
+ "accent": "#FFB02E",
+ "seed": 5,
+ "beats": [
+  {
+   "say": "Dune has",
+   "bg": "desert",
+   "text": "STARSHIPS|SHIELDS|*THE FUTURE*",
+   "ts": 118,
+   "ty": 470,
+   "art": [
+    {
+     "k": "ship",
+     "x": 540,
+     "y": 1080,
+     "s": 1.5,
+     "at": "starships",
+     "in": "left",
+     "do": [
+      [
+       "people",
+       "up",
+       0.8
+      ]
+     ]
+    },
+    {
+     "k": "eye",
+     "x": 540,
+     "y": 1200,
+     "s": 1.35,
+     "at": "people",
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So why does",
+   "bg": "night",
+   "text": "NO|*COMPUTERS?*",
+   "ts": 190,
+   "art": [
+    {
+     "k": "computer",
+     "x": 540,
+     "y": 1180,
+     "s": 1.55,
+     "in": "rise",
+     "do": [
+      [
+       "computer",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Because they're",
+   "bg": "ember",
+   "text": "*BANNED*",
+   "ts": 260,
+   "art": [
+    {
+     "k": "computer",
+     "x": 540,
+     "y": 1180,
+     "s": 1.5,
+     "in": "none",
+     "do": [
+      [
+       "banned",
+       "shake"
+      ],
+      [
+       "killed",
+       "drop",
+       0.7
+      ]
+     ]
+    },
+    {
+     "k": "ban",
+     "x": 540,
+     "y": 1150,
+     "s": 1.5,
+     "at": "banned",
+     "in": "slam",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "Ten thousand",
+   "bg": "space",
+   "text": "*10,000* YEARS|BEFORE PAUL",
+   "ts": 128,
+   "art": [
+    {
+     "k": "planet",
+     "x": 540,
+     "y": 1180,
+     "s": 1.7,
+     "in": "pop",
+     "o": 1,
+     "c": "#C46A2A",
+     "l": "#F2A950",
+     "do": [
+      [
+       "Paul",
+       "big",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "humans turned",
+   "bg": "ember",
+   "text": "HUMANS VS|*MACHINES*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "robot",
+     "x": 540,
+     "y": 1200,
+     "s": 1.19,
+     "in": "drop",
+     "do": [
+      [
+       "machines",
+       "shake"
+      ],
+      [
+       "tore",
+       "fall",
+       0.8
+      ]
+     ]
+    },
+    {
+     "k": "crowd",
+     "x": 540,
+     "y": 1620,
+     "s": 1.15,
+     "in": "rise",
+     "by": "y",
+     "sway": 14
+    }
+   ]
+  },
+  {
+   "say": "It's called",
+   "bg": "storm",
+   "text": "THE BUTLERIAN|*JIHAD*",
+   "ts": 140,
+   "art": [
+    {
+     "k": "crowd",
+     "x": 540,
+     "y": 1560,
+     "s": 1.2,
+     "in": "rise",
+     "by": "y",
+     "sway": 16
+    },
+    {
+     "k": "ban",
+     "x": 540,
+     "y": 1030,
+     "s": 0.9,
+     "at": "Jihad",
+     "in": "slam",
+     "sway": 4
+    },
+    {
+     "k": "robot",
+     "x": 540,
+     "y": 1050,
+     "s": 0.55,
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So people",
+   "bg": "warm",
+   "text": "PEOPLE BECAME|*THE COMPUTERS*",
+   "ts": 132,
+   "art": [
+    {
+     "k": "computer",
+     "x": 540,
+     "y": 1190,
+     "s": 1.4,
+     "in": "pop",
+     "do": [
+      [
+       "computers",
+       "hide",
+       0.4
+      ]
+     ]
+    },
+    {
+     "k": "mind",
+     "x": 500,
+     "y": 1300,
+     "s": 1.25,
+     "at": "computers",
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Mentats do",
+   "bg": "space",
+   "text": "*MENTATS*",
+   "ts": 210,
+   "art": [
+    {
+     "k": "mind",
+     "x": 500,
+     "y": 1360,
+     "s": 1.2,
+     "in": "rise",
+     "do": [
+      [
+       "calculations",
+       "grow",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Navigators",
+   "bg": "storm",
+   "text": "*NAVIGATORS*",
+   "ts": 176,
+   "art": [
+    {
+     "k": "tank",
+     "x": 690,
+     "y": 1150,
+     "s": 1.2,
+     "in": "drop",
+     "do": [
+      [
+       "steer",
+       "slideL",
+       0.7
+      ]
+     ]
+    },
+    {
+     "k": "ship",
+     "x": 820,
+     "y": 1560,
+     "s": 0.7,
+     "at": "steer",
+     "in": "right",
+     "do": [
+      [
+       "stars",
+       "left",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But what",
+   "bg": "ember",
+   "text": "WHAT DID THEY|*DO?*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "robot",
+     "x": 540,
+     "y": 1230,
+     "s": 1.6,
+     "in": "rise",
+     "do": [
+      [
+       "actually",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Frank Herbert",
+   "bg": "warm",
+   "text": "HE NEVER|*REALLY SAYS*",
+   "ts": 140,
+   "art": [
+    {
+     "k": "book",
+     "x": 540,
+     "y": 1180,
+     "s": 1.35,
+     "in": "rise",
+     "do": [
+      [
+       "never",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The prequels",
+   "bg": "storm",
+   "text": "ROBOT|*OVERLORD?*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "robot",
+     "x": 540,
+     "y": 1250,
+     "s": 0.95,
+     "in": "drop",
+     "do": [
+      [
+       "overlord",
+       "grow",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "planet",
+     "x": 540,
+     "y": 1760,
+     "s": 1.5,
+     "in": "rise",
+     "c": "#5C1218",
+     "l": "#D3422A"
+    }
+   ]
+  },
+  {
+   "say": "Other fans",
+   "bg": "night",
+   "text": "OR JUST|*LAZY?*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "couch",
+     "x": 520,
+     "y": 1330,
+     "s": 1.25,
+     "in": "left",
+     "sway": 2
+    },
+    {
+     "k": "computer",
+     "x": 780,
+     "y": 960,
+     "s": 0.62,
+     "at": "people",
+     "in": "drop"
+    }
+   ]
+  },
+  {
+   "say": "So which",
+   "bg": "desert",
+   "text": "WHICH DO|YOU *BELIEVE?*",
+   "ts": 148,
+   "art": [
+    {
+     "k": "robot",
+     "x": 290,
+     "y": 1220,
+     "s": 0.95,
+     "in": "left"
+    },
+    {
+     "k": "couch",
+     "x": 770,
+     "y": 1300,
+     "s": 0.78,
+     "in": "right"
+    },
+    {
+     "k": "q",
+     "x": 540,
+     "y": 1640,
+     "s": 0.7,
+     "at": "believe",
+     "in": "pop"
+    }
+   ]
+  }
+ ]
+}

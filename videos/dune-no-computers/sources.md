@@ -1,0 +1,3 @@
+- Ban on thinking machines, possession punishable by death, 10,000+ years before Dune, Herbert gives scant detail: https://en.wikipedia.org/wiki/Dune_(franchise) (read)
+- Mentats replace computers, Navigators compute routes with spice: https://en.wikipedia.org/wiki/Organizations_of_the_Dune_universe (read)
+- Prequels: machines led by Omnius; people had grown dependent on them: https://en.wikipedia.org/wiki/Dune:_The_Butlerian_Jihad (read)

@@ -1,0 +1,11 @@
+<linearGradient id="kDesert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1230"/><stop offset=".45" stop-color="#8A3324"/><stop offset=".75" stop-color="#F08A2C"/><stop offset="1" stop-color="#FFC765"/></linearGradient>
+<linearGradient id="kNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070B1E"/><stop offset=".6" stop-color="#14235A"/><stop offset="1" stop-color="#2C5B8C"/></linearGradient>
+<linearGradient id="kDoom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04110D"/><stop offset=".55" stop-color="#0C3A2B"/><stop offset="1" stop-color="#1E7A50"/></linearGradient>
+<linearGradient id="kStorm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120824"/><stop offset=".6" stop-color="#4A1B6B"/><stop offset="1" stop-color="#C23B6E"/></linearGradient>
+<linearGradient id="kEmber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16060A"/><stop offset=".6" stop-color="#5C1218"/><stop offset="1" stop-color="#D3422A"/></linearGradient>
+<linearGradient id="kWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B1E2B"/><stop offset="1" stop-color="#D98A4A"/></linearGradient>
+<linearGradient id="kSteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6EDF0"/><stop offset=".5" stop-color="#93A3AB"/><stop offset="1" stop-color="#4B5A63"/></linearGradient>
+<radialGradient id="kGlow"><stop offset="0" stop-color="#FFF3CF" stop-opacity=".95"/><stop offset=".35" stop-color="#FFC765" stop-opacity=".5"/><stop offset="1" stop-color="#FFC765" stop-opacity="0"/></radialGradient>
+<radialGradient id="kCool"><stop offset="0" stop-color="#D9FBFF" stop-opacity=".95"/><stop offset=".4" stop-color="#4FC3FF" stop-opacity=".45"/><stop offset="1" stop-color="#4FC3FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="kLime"><stop offset="0" stop-color="#E9FFD0" stop-opacity=".95"/><stop offset=".4" stop-color="#6BE38A" stop-opacity=".45"/><stop offset="1" stop-color="#6BE38A" stop-opacity="0"/></radialGradient>
+<linearGradient id="kFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".62"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>

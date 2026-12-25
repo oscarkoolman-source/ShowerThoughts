@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__ElevenLabs__creative_generate_speech",
+      "mcp__Windsor_ai_for_Social_Media__youtube_upload_video",
+      "mcp__Windsor_ai_for_Social_Media__youtube_update_video_details",
+      "mcp__Windsor_ai_for_Social_Media__youtube_update_video_thumbnail",
+      "mcp__claude_ai_ElevenLabs__creative_generate_speech",
+      "mcp__claude_ai_Windsor_ai_for_Social_Media__youtube_upload_video",
+      "mcp__claude_ai_Windsor_ai_for_Social_Media__youtube_update_video_details",
+      "mcp__claude_ai_Windsor_ai_for_Social_Media__youtube_update_video_thumbnail"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*(ElevenLabs|Windsor).*|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.mjs\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*(ElevenLabs|Windsor).*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.mjs\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

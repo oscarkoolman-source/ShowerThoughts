@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.wav
+videos/*/film.mp4
+videos/*/film/
+videos/*/sheet.png
+videos/*/stills.png

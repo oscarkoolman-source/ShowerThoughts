@@ -1,0 +1,3 @@
+- Thor hesitates when he unmasks Doom; a Stark from another Earth crash-lands at the end: https://en.wikipedia.org/wiki/Avengers:_Doomsday (read)
+- Unscarred Doom already looks like Tony in the flashback; "killed thousands"; no reason given: https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-biggest-unanswered-questions-171800896.html (read)
+- Resemblance unresolved; own name and family history: https://www.thatlovepodcast.com/post/avengers-doomsday-biggest-unanswered-questions/ (read)

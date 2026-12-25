@@ -1,0 +1,78 @@
+{
+ "pass": true,
+ "sha256": "7f6145fb5849f8550fe5668a36d228eaeddae2ab515b3017dfeefbe8972962ec",
+ "title": "Why Owning a Computer in Dune Gets You Killed | elevenlabs.io",
+ "checks": [
+  {
+   "name": "size 1080×1920",
+   "pass": true,
+   "got": "1080×1920"
+  },
+  {
+   "name": "30 fps",
+   "pass": true,
+   "got": "30/1"
+  },
+  {
+   "name": "under 60 s",
+   "pass": true,
+   "got": 38.6
+  },
+  {
+   "name": "ends just after the voice",
+   "pass": true,
+   "got": "38.6 against 36.989388"
+  },
+  {
+   "name": "under 95 MB",
+   "pass": true,
+   "got": 19484428
+  },
+  {
+   "name": "has sound",
+   "pass": true
+  },
+  {
+   "name": "script within budget",
+   "pass": true,
+   "got": 568
+  },
+  {
+   "name": "three sources or more",
+   "pass": true,
+   "got": 3
+  },
+  {
+   "name": "says it is unofficial",
+   "pass": true
+  },
+  {
+   "name": "title",
+   "pass": true,
+   "got": "Why Owning a Computer in Dune Gets You Killed | elevenlabs.io"
+  },
+  {
+   "name": "description with a source and AI voice note",
+   "pass": true,
+   "got": 641
+  },
+  {
+   "name": "no black gaps",
+   "pass": true
+  },
+  {
+   "name": "nothing stands still for 2.5 s",
+   "pass": true
+  },
+  {
+   "name": "voice is loud enough",
+   "pass": true,
+   "got": -19.5
+  },
+  {
+   "name": "the voice says the script",
+   "pass": true,
+   "got": "0.979 Ten thousand"
+  }
+ ]
+}

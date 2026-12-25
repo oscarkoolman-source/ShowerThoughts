@@ -1,0 +1,1 @@
+This project makes a day of YouTube shorts per scheduled run. Follow `RUN.md` from top to bottom. The owner's limits are in `config.json`; only the owner changes them. Commit with short messages. Nothing private belongs in here: the project is public, so no account ids, e-mail addresses or keys, in files or commit messages.

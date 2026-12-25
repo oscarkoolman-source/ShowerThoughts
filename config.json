@@ -1,0 +1,17 @@
+{
+  "channel_topic": "Questions people really ask about Avengers: Doomsday and Dune: Part Three that the films and books leave open",
+  "made_for_kids": false,
+  "category_id": "24",
+  "voice_id": "pVnrL6sighQX7hVz89cp",
+  "voice_model": "eleven_v4",
+  "max_takes_per_week": 28,
+  "keep_credits_in_reserve": 600,
+  "max_characters": 600,
+  "videos_per_day": 4,
+  "hours_between": 6,
+  "max_uploads_per_week": 28,
+  "veto_hours": 24,
+  "thumbnails": false,
+  "title_must_contain": "elevenlabs.io",
+  "voice_name": "Henry - Deep, Professional, and Soothing"
+}

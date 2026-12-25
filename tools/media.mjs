@@ -1,0 +1,9 @@
+// node tools/media.mjs <slug> [slug …]   Gives finished films a public web address, by pushing only them to the "media" branch in one go.
+// Each push replaces the last one, so films never pile up in the project. The main branch is not touched. Push a whole day together.
+import { execFileSync } from 'node:child_process'; import { existsSync, readFileSync } from 'node:fs'; import { createHash } from 'node:crypto';
+const slugs = process.argv.slice(2), git = (a, input) => execFileSync('git', a, { input, stdio: ['pipe', 'pipe', 'inherit'] }).toString().trim(), hash = b => createHash('sha256').update(b).digest('hex'), files = []; if (!slugs.length) throw new Error('Which videos?');
+for (const s of slugs) { const V = `videos/${s}/`, q = JSON.parse(readFileSync(V + 'qa.json')); if (!q.pass || q.sha256 !== hash(readFileSync(V + 'film.mp4'))) throw new Error(`Run tools/qa.mjs ${s} first: this film has not passed.`); files.push([s + '.mp4', V + 'film.mp4']); if (existsSync(V + 'thumbnail.png')) files.push([s + '.png', V + 'thumbnail.png']); }
+const tree = git(['mktree'], files.map(([n, f]) => `100644 blob ${git(['hash-object', '-w', f])}\t${n}\n`).join('')), commit = git(['commit-tree', tree, '-m', 'Media']);
+git(['push', '-q', '--force', 'origin', `${commit}:refs/heads/media`]); const repo = git(['remote', 'get-url', 'origin']).replace(/\.git$/, '').split(/[/:]/).slice(-2).join('/'), url = n => `https://raw.githubusercontent.com/${repo}/${commit}/${n}`;
+if (!process.env.NO_CHECK) await Promise.all(files.map(async ([n, f]) => { for (let i = 0; i < 6; i++) { if (i) await new Promise(r => setTimeout(r, 5000)); const r = await fetch(url(n)).catch(() => null); if (r?.ok && hash(Buffer.from(await r.arrayBuffer())) === hash(readFileSync(f))) return; } throw new Error('Not readable from outside: ' + url(n)); }));
+console.log(JSON.stringify(Object.fromEntries(files.map(([n]) => [n, url(n)])), null, 1));
