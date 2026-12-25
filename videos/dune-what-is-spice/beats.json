@@ -1,0 +1,368 @@
+{
+ "accent": "#FF9A3C",
+ "seed": 12,
+ "beats": [
+  {
+   "say": "What is",
+   "bg": "desert",
+   "text": "WHAT IS|*SPICE?*",
+   "ts": 200,
+   "art": [
+    {
+     "k": "spice",
+     "y": 1300,
+     "s": 1.4,
+     "in": "none",
+     "do": [
+      [
+       "made",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "You might",
+   "bg": "night",
+   "text": "YOU MIGHT|NOT WANT|TO *KNOW*",
+   "ts": 140,
+   "art": [
+    {
+     "k": "spice",
+     "x": 540,
+     "y": 1420,
+     "s": 1.1,
+     "in": "none"
+    },
+    {
+     "k": "q",
+     "x": 540,
+     "y": 1010,
+     "s": 0.6,
+     "in": "pop",
+     "do": [
+      [
+       "know",
+       "grow",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In Dune",
+   "bg": "space",
+   "text": "*EVERYONE*|WANTS IT",
+   "ts": 170,
+   "art": [
+    {
+     "k": "planet",
+     "y": 1180,
+     "s": 1.3,
+     "in": "pop",
+     "c": "#C8642B",
+     "l": "#F2A84B"
+    },
+    {
+     "k": "crowd",
+     "y": 1720,
+     "s": 1.15,
+     "at": "everyone",
+     "in": "rise",
+     "by": "y",
+     "sway": 12
+    }
+   ]
+  },
+  {
+   "say": "It smells",
+   "bg": "warm",
+   "text": "SMELLS LIKE|*CINNAMON*",
+   "ts": 160,
+   "art": [
+    {
+     "k": "cinnamon",
+     "y": 1230,
+     "s": 1.25,
+     "in": "drop",
+     "do": [
+      [
+       "cinnamon",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And it starts",
+   "bg": "ember",
+   "text": "*WORM*|DROPPINGS?",
+   "ts": 175,
+   "art": [
+    {
+     "k": "drops",
+     "y": 1330,
+     "s": 1.25,
+     "at": "worm",
+     "in": "drop",
+     "do": [
+      [
+       "droppings",
+       "shake",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Deep under",
+   "bg": "desert",
+   "text": "DEEP UNDER|THE *SAND*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "worm",
+     "y": 1420,
+     "s": 1.15,
+     "in": "rise",
+     "do": [
+      [
+       "live",
+       "drop",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "baby",
+   "bg": "ember",
+   "text": "*LITTLE*|MAKERS",
+   "ts": 185,
+   "art": [
+    {
+     "k": "grub",
+     "x": 540,
+     "y": 1150,
+     "s": 1.2,
+     "in": "left",
+     "sway": 9
+    },
+    {
+     "k": "grub",
+     "x": 300,
+     "y": 1450,
+     "s": 0.62,
+     "at": "called",
+     "in": "left",
+     "sway": 12
+    },
+    {
+     "k": "grub",
+     "x": 790,
+     "y": 1540,
+     "s": 0.62,
+     "at": "little",
+     "in": "right",
+     "sway": 12
+    }
+   ]
+  },
+  {
+   "say": "When water",
+   "bg": "night",
+   "text": "*WATER*|FLOODS IN",
+   "ts": 175,
+   "art": [
+    {
+     "k": "drops",
+     "y": 1420,
+     "s": 1,
+     "in": "none"
+    },
+    {
+     "k": "wave",
+     "x": 540,
+     "y": 1640,
+     "s": 1.2,
+     "at": "water",
+     "in": "rise",
+     "by": "y",
+     "sway": 26
+    }
+   ]
+  },
+  {
+   "say": "it grows",
+   "bg": "storm",
+   "text": "GROWS LIKE|A *FUNGUS*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "fungus",
+     "y": 1380,
+     "s": 1.3,
+     "in": "rise",
+     "sway": 3,
+     "do": [
+      [
+       "fungus",
+       "grow",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Gas builds",
+   "bg": "desert",
+   "text": "*GAS*|BUILDS UP",
+   "ts": 175,
+   "art": [
+    {
+     "k": "bubbles",
+     "y": 1420,
+     "s": 1.15,
+     "in": "pop",
+     "do": [
+      [
+       "builds",
+       "grow",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "until the",
+   "bg": "ember",
+   "text": "THE DESERT|*EXPLODES*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "burst",
+     "y": 1220,
+     "s": 1.2,
+     "at": "explodes",
+     "in": "slam",
+     "sway": 6,
+     "do": [
+      [
+       "explodes",
+       "shake",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then sun",
+   "bg": "desert",
+   "text": "*SUN*|AND AIR",
+   "ts": 185,
+   "art": [
+    {
+     "k": "sun",
+     "x": 540,
+     "y": 1050,
+     "s": 1,
+     "in": "drop"
+    },
+    {
+     "k": "drops",
+     "y": 1560,
+     "s": 0.8,
+     "in": "rise",
+     "do": [
+      [
+       "turn",
+       "hide",
+       0.4
+      ]
+     ]
+    },
+    {
+     "k": "spice",
+     "y": 1540,
+     "s": 0.95,
+     "at": "spice",
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And people",
+   "bg": "warm",
+   "text": "PEOPLE|*EAT IT*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "kid",
+     "y": 1260,
+     "s": 1.35,
+     "in": "rise",
+     "scared": 1
+    },
+    {
+     "k": "spice",
+     "x": 540,
+     "y": 1660,
+     "s": 0.8,
+     "at": "eat",
+     "in": "rise"
+    }
+   ]
+  },
+  {
+   "say": "So how",
+   "bg": "space",
+   "text": "SEE THE|*FUTURE?*",
+   "ts": 175,
+   "art": [
+    {
+     "k": "eye",
+     "y": 1230,
+     "s": 1.4,
+     "in": "pop",
+     "do": [
+      [
+       "future",
+       "grow",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tell me",
+   "bg": "storm",
+   "text": "YOUR|*THEORY?*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "spice",
+     "x": 540,
+     "y": 1500,
+     "s": 1.05,
+     "in": "none"
+    },
+    {
+     "k": "q",
+     "y": 1090,
+     "s": 0.8,
+     "in": "slam",
+     "sway": 8
+    }
+   ]
+  }
+ ]
+}

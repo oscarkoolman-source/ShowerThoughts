@@ -1,0 +1,3 @@
+- Thor is granted the Odinforce, almost defeats Doom, hesitates at the unmasked face and is killed: https://en.wikipedia.org/wiki/Avengers:_Doomsday (read)
+- Wolverine and Deadpool seem to die, then Sue finds them immobilised by green magic in the basement of Doom's castle: https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-biggest-unanswered-questions-171800896.html (read)
+- The film does not follow Thor into an afterlife: https://www.thatlovepodcast.com/post/avengers-doomsday-biggest-unanswered-questions/ (read)

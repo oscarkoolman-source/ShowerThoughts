@@ -1,0 +1,3 @@
+- Water floods the excretions of little makers, a fungus-like pre-spice mass grows, gas causes an explosive blow, sun and air turn it into melange; cinnamon smell: https://en.wikipedia.org/wiki/Melange_(fictional_drug) (read)
+- Little makers are the larval stage of the sandworm; spice is waste matter of the larvae: https://en.wikipedia.org/wiki/Sandworm_(Dune) (read)
+- Spice as the most sought-after substance: https://en.wikipedia.org/wiki/Dune_(franchise) (read earlier)

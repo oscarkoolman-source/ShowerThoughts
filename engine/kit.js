@@ -59,7 +59,7 @@ DATA.beats.forEach((b, n) => shot('s' + (n + 1), a => {
     (o.do || []).forEach(([t, k, d]) => { if (k === 'shake') wild(a, t, d || .7, 26)(a.$('.h' + i)); else { if (!ACT[k]) throw Error('No action called ' + k); ACT[k](a, '.d' + i, t, d || .6); } });
     if (o.k === 'mind') a.proc(t => a.$$(`.w${i} .gr`).forEach(g => g.setAttribute('transform', `translate(50 -170) rotate(${(t * 70).toFixed(1)})`)));
     if (o.k === 'tank') a.proc(t => a.$$(`.w${i} .gs`).forEach(g => g.setAttribute('transform', `translate(${(Math.sin(t * 1.3) * 24).toFixed(1)} ${(Math.cos(t) * 30).toFixed(1)})`)));
-    if (o.k === 'masks') a.ft(`.w${i} .mm`, { scale: 0 }, { scale: 1 }, o.t, .4, 'back.out(1.8)', .06);
+    if (o.k === 'masks' || o.k === 'films') a.ft(`.w${i} .mm`, { scale: 0 }, { scale: 1 }, o.t, .4, 'back.out(1.8)', .06);
     const fl = a.$$(`.w${i} .fl`); if (fl.length) a.proc(t => fl.forEach((g, j) => g.setAttribute('opacity', (.72 + .28 * Math.sin(t * 13 + j * 2)).toFixed(2))));
   });
   if (n) a.enter(b.enter || ['left', 'rise', 'iris', 'right', 'fall'][n % 5], .42, { c: DATA.accent });

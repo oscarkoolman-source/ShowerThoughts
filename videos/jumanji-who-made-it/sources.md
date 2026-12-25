@@ -1,0 +1,3 @@
+- Two brothers bury the box in 1869 ("May God have mercy on his soul"); drums draw Alan in 1969; the films never tell who created it: https://www.looper.com/185601/the-entire-jumanji-story-explained/ (read, written before the 2026 film, so the script says "first three films")
+- Alan is trapped from 1969 to 1995: https://en.wikipedia.org/wiki/Jumanji_(film) (read)
+- Ignored for modern entertainment, the board game becomes a video game; Open World is out 25 December 2026: https://en.wikipedia.org/wiki/Jumanji (read)

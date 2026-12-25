@@ -1,0 +1,426 @@
+{
+ "accent": "#7CF29A",
+ "seed": 21,
+ "beats": [
+  {
+   "say": "Who made",
+   "bg": "doom",
+   "text": "WHO MADE|*JUMANJI?*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "box",
+     "y": 1230,
+     "s": 1.4,
+     "in": "none",
+     "do": [
+      [
+       "Jumanji",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Not the",
+   "bg": "night",
+   "text": "NOT THE|*FILM*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "films",
+     "y": 1200,
+     "s": 1.05,
+     "in": "pop",
+     "sway": 2
+    },
+    {
+     "k": "ban",
+     "y": 1200,
+     "s": 1.45,
+     "at": "film",
+     "in": "slam",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "The game",
+   "bg": "warm",
+   "text": "THE *GAME*",
+   "ts": 210,
+   "art": [
+    {
+     "k": "dice",
+     "y": 1200,
+     "s": 1.35,
+     "in": "drop",
+     "do": [
+      [
+       "game",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In 1869",
+   "bg": "night",
+   "text": "*1869*",
+   "ts": 270,
+   "art": [
+    {
+     "k": "trees",
+     "y": 1330,
+     "s": 1.1,
+     "in": "rise",
+     "sway": 0
+    },
+    {
+     "k": "brothers",
+     "y": 1500,
+     "s": 1.05,
+     "at": "two",
+     "in": "rise"
+    }
+   ]
+  },
+  {
+   "say": "bury it",
+   "bg": "night",
+   "text": "BURIED IN|THE *WOODS*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "trees",
+     "y": 1250,
+     "s": 1.1,
+     "in": "none",
+     "sway": 0
+    },
+    {
+     "k": "box",
+     "y": 1300,
+     "s": 0.95,
+     "in": "none",
+     "do": [
+      [
+       "bury",
+       "drop",
+       1
+      ]
+     ]
+    },
+    {
+     "k": "mound",
+     "y": 1660,
+     "s": 1.3,
+     "in": "none",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "One says",
+   "bg": "ember",
+   "text": "\"GOD HAVE|*MERCY*\"",
+   "ts": 170,
+   "art": [
+    {
+     "k": "kid",
+     "y": 1280,
+     "s": 1.4,
+     "in": "rise",
+     "scared": 1,
+     "cap": 1,
+     "shirt": "#5B4636",
+     "do": [
+      [
+       "mercy",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A hundred",
+   "bg": "storm",
+   "text": "*100* YEARS|LATER",
+   "ts": 175,
+   "art": [
+    {
+     "k": "drum",
+     "y": 1330,
+     "s": 1.25,
+     "at": "boy",
+     "in": "rise",
+     "do": [
+      [
+       "drums",
+       "shake",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He finds",
+   "bg": "doom",
+   "text": "HE GETS|*TRAPPED*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "vortex",
+     "y": 1240,
+     "s": 1.1,
+     "in": "pop",
+     "sway": 0
+    },
+    {
+     "k": "kid",
+     "y": 1240,
+     "s": 0.8,
+     "in": "none",
+     "scared": 1,
+     "do": [
+      [
+       "trapped",
+       "shrink",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "for twenty",
+   "bg": "doom",
+   "text": "FOR *26*|YEARS",
+   "ts": 210,
+   "art": [
+    {
+     "k": "trees",
+     "y": 1450,
+     "s": 1.1,
+     "in": "rise",
+     "sway": 0
+    },
+    {
+     "k": "eyes",
+     "y": 1330,
+     "s": 1.2,
+     "at": "six",
+     "in": "pop",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "Then kids",
+   "bg": "warm",
+   "text": "NO MORE|*BOARD GAMES*",
+   "ts": 145,
+   "art": [
+    {
+     "k": "box",
+     "y": 1250,
+     "s": 1.15,
+     "in": "none",
+     "do": [
+      [
+       "stop",
+       "shrink",
+       0.6
+      ]
+     ]
+    },
+    {
+     "k": "q",
+     "x": 540,
+     "y": 1600,
+     "s": 0.5,
+     "at": "games",
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "So it turns",
+   "bg": "storm",
+   "text": "NOW IT'S A|*VIDEO GAME*",
+   "ts": 155,
+   "art": [
+    {
+     "k": "box",
+     "y": 1250,
+     "s": 1.05,
+     "in": "none",
+     "do": [
+      [
+       "turns",
+       "hide",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "gamepad",
+     "y": 1280,
+     "s": 1.35,
+     "at": "itself",
+     "in": "pop",
+     "do": [
+      [
+       "video",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It calls",
+   "bg": "ember",
+   "text": "IT *CALLS* YOU",
+   "ts": 165,
+   "art": [
+    {
+     "k": "drum",
+     "y": 1330,
+     "s": 1.25,
+     "in": "rise",
+     "do": [
+      [
+       "calls",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It changes",
+   "bg": "space",
+   "text": "IT CHANGES|*SHAPE*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "box",
+     "x": 290,
+     "y": 1200,
+     "s": 0.75,
+     "in": "left"
+    },
+    {
+     "k": "gamepad",
+     "x": 790,
+     "y": 1400,
+     "s": 0.75,
+     "at": "changes",
+     "in": "right"
+    }
+   ]
+  },
+  {
+   "say": "It wants",
+   "bg": "doom",
+   "text": "IT WANTS TO|BE *PLAYED*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "box",
+     "y": 1360,
+     "s": 1.2,
+     "in": "rise"
+    },
+    {
+     "k": "dice",
+     "y": 930,
+     "s": 0.6,
+     "at": "be",
+     "in": "drop",
+     "do": [
+      [
+       "played",
+       "shake",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But the",
+   "bg": "night",
+   "text": "3 FILMS|*NO ANSWER*",
+   "ts": 160,
+   "art": [
+    {
+     "k": "films",
+     "y": 1200,
+     "s": 1.05,
+     "in": "none",
+     "do": [
+      [
+       "never",
+       "shake"
+      ]
+     ]
+    },
+    {
+     "k": "q",
+     "y": 1620,
+     "s": 0.62,
+     "at": "why",
+     "in": "pop",
+     "c": "#7CF29A"
+    }
+   ]
+  },
+  {
+   "say": "The new",
+   "bg": "storm",
+   "text": "THE *NEW* ONE|IS OUT",
+   "ts": 160,
+   "art": [
+    {
+     "k": "ticket",
+     "y": 1200,
+     "s": 1.45,
+     "in": "drop",
+     "sway": 8,
+     "do": [
+      [
+       "now",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So did",
+   "bg": "doom",
+   "text": "DID IT|*TELL US?*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "box",
+     "y": 1230,
+     "s": 1.4,
+     "in": "rise",
+     "do": [
+      [
+       "finally",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

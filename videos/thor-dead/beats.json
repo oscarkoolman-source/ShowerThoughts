@@ -1,0 +1,372 @@
+{
+ "accent": "#8FE3FF",
+ "seed": 5,
+ "beats": [
+  {
+   "say": "Is Thor",
+   "bg": "storm",
+   "text": "IS *THOR*|REALLY DEAD?",
+   "ts": 160,
+   "art": [
+    {
+     "k": "viking",
+     "y": 1250,
+     "s": 1.35,
+     "in": "none",
+     "do": [
+      [
+       "dead",
+       "shake"
+      ]
+     ]
+    },
+    {
+     "k": "hammer",
+     "x": 850,
+     "y": 1500,
+     "s": 0.75,
+     "r": 20,
+     "at": "really",
+     "in": "drop"
+    }
+   ]
+  },
+  {
+   "say": "He prays",
+   "bg": "space",
+   "text": "HE PRAYS|TO *ODIN*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "viking",
+     "y": 1420,
+     "s": 1.05,
+     "in": "rise"
+    },
+    {
+     "k": "bolt",
+     "x": 540,
+     "y": 880,
+     "s": 0.7,
+     "at": "Odin",
+     "in": "slam",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "gets the",
+   "bg": "night",
+   "text": "THE|*ODINFORCE*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "bolt",
+     "x": 230,
+     "y": 1180,
+     "s": 0.85,
+     "in": "slam",
+     "sway": 0
+    },
+    {
+     "k": "bolt",
+     "x": 860,
+     "y": 1180,
+     "s": 0.85,
+     "in": "slam",
+     "sway": 0
+    },
+    {
+     "k": "viking",
+     "y": 1330,
+     "s": 1.2,
+     "in": "pop",
+     "do": [
+      [
+       "Odinforce",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "and almost",
+   "bg": "doom",
+   "text": "*ALMOST*|BEATS DOOM",
+   "ts": 160,
+   "art": [
+    {
+     "k": "mask",
+     "x": 640,
+     "y": 1230,
+     "s": 1.2,
+     "in": "right",
+     "do": [
+      [
+       "beats",
+       "tilt",
+       0.4
+      ]
+     ]
+    },
+    {
+     "k": "hammer",
+     "x": 230,
+     "y": 1250,
+     "s": 0.95,
+     "r": -24,
+     "at": "beats",
+     "in": "left"
+    }
+   ]
+  },
+  {
+   "say": "Then he",
+   "bg": "storm",
+   "text": "*TONY'S*|FACE",
+   "ts": 180,
+   "art": [
+    {
+     "k": "man",
+     "y": 1250,
+     "s": 1.35,
+     "in": "none",
+     "shirt": "#0C3A2B",
+     "scar": 1
+    },
+    {
+     "k": "mask",
+     "y": 1200,
+     "s": 1.35,
+     "in": "none",
+     "do": [
+      [
+       "mask",
+       "right",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "and hesitates",
+   "bg": "night",
+   "text": "HE|*HESITATES*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "viking",
+     "y": 1290,
+     "s": 1.3,
+     "in": "fade",
+     "do": [
+      [
+       "hesitates",
+       "shake",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Doom kills",
+   "bg": "ember",
+   "text": "*DOOM*|KILLS HIM",
+   "ts": 170,
+   "art": [
+    {
+     "k": "hammer",
+     "x": 540,
+     "y": 1330,
+     "s": 1.25,
+     "r": 4,
+     "in": "none",
+     "sway": 2,
+     "do": [
+      [
+       "kills",
+       "fall",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But the",
+   "bg": "warm",
+   "text": "NO *VALHALLA*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "gate",
+     "y": 1240,
+     "s": 1.15,
+     "in": "rise",
+     "sway": 0
+    },
+    {
+     "k": "ban",
+     "y": 1200,
+     "s": 1.35,
+     "at": "Valhalla",
+     "in": "slam",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "We just",
+   "bg": "space",
+   "text": "WHERE DID|*HE GO?*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "q",
+     "y": 1200,
+     "s": 1.35,
+     "in": "slam",
+     "c": "#7CF29A",
+     "sway": 6
+    },
+    {
+     "k": "hammer",
+     "x": 200,
+     "y": 1560,
+     "s": 0.5,
+     "r": -30,
+     "in": "pop"
+    }
+   ]
+  },
+  {
+   "say": "And dead",
+   "bg": "storm",
+   "text": "*DEAD* ISN'T|ALWAYS *GONE*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "tablet",
+     "y": 1260,
+     "s": 1.15,
+     "in": "rise",
+     "do": [
+      [
+       "gone",
+       "fall",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Wolverine",
+   "bg": "ember",
+   "text": "THEY SEEMED|TO *DIE* TOO",
+   "ts": 140,
+   "art": [
+    {
+     "k": "tablet",
+     "x": 300,
+     "y": 1300,
+     "s": 0.8,
+     "in": "left",
+     "lines": 3
+    },
+    {
+     "k": "tablet",
+     "x": 790,
+     "y": 1300,
+     "s": 0.8,
+     "at": "Deadpool",
+     "in": "right",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "say": "Then Sue",
+   "bg": "doom",
+   "text": "*FROZEN*",
+   "ts": 220,
+   "art": [
+    {
+     "k": "frozen",
+     "y": 1260,
+     "s": 1.1,
+     "in": "rise",
+     "sway": 0,
+     "do": [
+      [
+       "frozen",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "under",
+   "bg": "doom",
+   "text": "UNDER DOOM'S|*CASTLE*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "castle",
+     "y": 1300,
+     "s": 1.35,
+     "in": "rise",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "So is Thor",
+   "bg": "warm",
+   "text": "IN|*VALHALLA?*",
+   "ts": 175,
+   "art": [
+    {
+     "k": "gate",
+     "y": 1300,
+     "s": 1.1,
+     "in": "pop",
+     "sway": 0
+    },
+    {
+     "k": "viking",
+     "y": 1420,
+     "s": 0.62,
+     "at": "Valhalla",
+     "in": "rise"
+    }
+   ]
+  },
+  {
+   "say": "or is",
+   "bg": "doom",
+   "text": "OR A|*PRISONER?*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "viking",
+     "y": 1270,
+     "s": 1.2,
+     "in": "none"
+    },
+    {
+     "k": "frozenpane",
+     "y": 1220,
+     "s": 1.3,
+     "at": "prisoners",
+     "in": "slam",
+     "sway": 0
+    }
+   ]
+  }
+ ]
+}
