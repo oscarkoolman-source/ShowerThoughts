@@ -13,5 +13,6 @@
   "veto_hours": 24,
   "thumbnails": false,
   "title_must_contain": "elevenlabs.io",
-  "voice_name": "Henry - Deep, Professional, and Soothing"
+  "voice_name": "Henry - Deep, Professional, and Soothing",
+  "publish_time": "17:00 Europe/London"
 }
