@@ -4,15 +4,19 @@
   "category_id": "24",
   "voice_id": "pVnrL6sighQX7hVz89cp",
   "voice_model": "eleven_v4",
-  "max_takes_per_week": 7,
+  "max_takes_per_week": 21,
   "keep_credits_in_reserve": 600,
   "max_characters": 600,
-  "videos_per_day": 1,
-  "hours_between": 24,
-  "max_uploads_per_week": 7,
+  "videos_per_day": 3,
+  "max_uploads_per_week": 21,
   "veto_hours": 24,
   "thumbnails": false,
   "title_must_contain": "elevenlabs.io",
   "voice_name": "Henry - Deep, Professional, and Soothing",
-  "publish_time": "17:00 Europe/London"
+  "publish_times": [
+    "12:00",
+    "17:00",
+    "21:00"
+  ],
+  "publish_time_zone": "Europe/London"
 }
