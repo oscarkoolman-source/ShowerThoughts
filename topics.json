@@ -12,21 +12,21 @@
   "status": "ready to upload"
  },
  {
+  "slug": "thor-dead",
+  "series": "Doomsday",
+  "question": "Is Thor really dead?",
+  "status": "next"
+ },
+ {
   "slug": "dune-what-is-spice",
   "series": "Dune",
   "question": "What is spice actually made of?",
   "status": "next"
  },
  {
-  "slug": "mjolnir-steve",
-  "series": "Doomsday",
-  "question": "Why can't Steve lift Thor's hammer any more?",
-  "status": "next"
- },
- {
-  "slug": "dune-why-swords",
-  "series": "Dune",
-  "question": "Why do they fight with knives in the far future?",
+  "slug": "jumanji-who-made-it",
+  "series": "Jumanji: Open World",
+  "question": "Who made the Jumanji game?",
   "status": "next"
  },
  {
@@ -36,21 +36,39 @@
   "status": "next"
  },
  {
-  "slug": "dune-worm-water",
-  "series": "Dune",
-  "question": "Why does water kill sandworms?",
-  "status": "next"
- },
- {
-  "slug": "thor-dead",
-  "series": "Doomsday",
-  "question": "Is Thor really dead?",
+  "slug": "werwulf-real-history",
+  "series": "Werwulf",
+  "question": "Did people in the Middle Ages really believe in werewolves?",
   "status": "next"
  },
  {
   "slug": "dune-is-paul-dead",
   "series": "Dune",
   "question": "Did Paul really die in the desert?",
+  "status": "next"
+ },
+ {
+  "slug": "mjolnir-steve",
+  "series": "Doomsday",
+  "question": "Why can't Steve lift Thor's hammer any more?",
+  "status": "next"
+ },
+ {
+  "slug": "narnia-where-from",
+  "series": "Narnia: The Magician's Nephew",
+  "question": "Where did the wardrobe to Narnia come from?",
+  "status": "next"
+ },
+ {
+  "slug": "dune-why-swords",
+  "series": "Dune",
+  "question": "Why do they fight with knives in the far future?",
+  "status": "next"
+ },
+ {
+  "slug": "dune-worm-water",
+  "series": "Dune",
+  "question": "Why does water kill sandworms?",
   "status": "next"
  },
  {
