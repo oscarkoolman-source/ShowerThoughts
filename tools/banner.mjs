@@ -1,0 +1,9 @@
+// node tools/banner.mjs   Turns channel/banner.html (2560×1440) into channel/banner.png, plus check.png: how phones, computers and TVs crop it.
+import { createRequire } from 'node:module'; import { readFileSync, statSync, writeFileSync } from 'node:fs'; import { resolve } from 'node:path'; import { execSync } from 'node:child_process';
+const need = createRequire(import.meta.url); let pw; try { pw = need('playwright'); } catch { pw = need(execSync('npm root -g').toString().trim() + '/playwright'); }
+const page = process.argv[2] || 'channel/banner.html', b = await pw.chromium.launch(), p = await b.newPage({ viewport: { width: 2560, height: 1440 } }); p.on('pageerror', e => console.log('ERROR', e.message));
+await p.goto('file://' + resolve(page)); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300); await p.screenshot({ path: 'channel/banner.png' });
+const out = await p.evaluate(() => [...document.querySelectorAll('.safe')].map(e => { const r = e.getBoundingClientRect(); return [e.textContent.slice(0, 30), Math.round(r.left), Math.round(r.top), Math.round(r.right), Math.round(r.bottom), r.left >= 507 && r.right <= 2053 && r.top >= 509 && r.bottom <= 931]; })); console.log(JSON.stringify(out));
+const img = 'data:image/png;base64,' + readFileSync('channel/banner.png').toString('base64'), crop = (w, h, x, y, k) => `<div style="width:${w * k}px;height:${h * k}px;background:url(${img}) ${-x * k}px ${-y * k}px/${2560 * k}px;margin:10px"></div>`;
+await p.setViewportSize({ width: 1300, height: 1150 }); await p.setContent('<body style="margin:0;background:#888;font:16px sans-serif">Phone' + crop(1546, 423, 507, 509, .5) + 'Computer' + crop(2560, 423, 0, 509, .5) + 'TV' + crop(2560, 1440, 0, 0, .4)); if (process.env.CHECK) await p.screenshot({ path: process.env.CHECK });
+await b.close(); console.log(Math.round(statSync('channel/banner.png').size / 1024) + ' KB');

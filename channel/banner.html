@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Channel banner</title><link rel="stylesheet" href="../engine/style.css"><script src="../engine/vendor/gsap.min.js"></script>
+<style>html,body{width:2560px;height:1440px;background:#120824}svg{display:block}.t{font-family:Anton;letter-spacing:.012em}</style></head><body class="kit"><div id="root" style="display:none"></div><svg id="b" width="2560" height="1440" viewBox="0 0 2560 1440"></svg>
+<script>window.DATA={beats:[],seed:3,dur:1};var DATA=window.DATA;</script><script src="../engine/lib.js"></script><script src="../engine/art.js"></script><script src="../engine/kit.js"></script>
+<script>
+const r=rng(11), W=2560;
+const star=J(260,()=>O((r()*W).toFixed(0),(r()*1100).toFixed(0),(1.5+r()*4).toFixed(1),'#fff',`opacity="${(.2+r()*.7).toFixed(2)}"`));
+const hill=(y,c,s,h)=>{const q=rng(s);let d=`M-50,1500 V${y}`;for(let x=-50;x<2650;x+=300)d+=` Q${x+150},${y-h*(.3+q())} ${x+300},${y-h*.2*q()}`;return P(d+' V1500Z',c);};
+// a shower that rains questions onto a thinking head
+const drops=[[-92,-10,58,-8],[-20,34,74,6],[62,-4,60,10],[-66,74,50,12],[104,64,46,-10]].map(([x,y,s,a],i)=>T(0,0,'?',s,[K.gold,'#8FE3FF',K.lime,'#8FE3FF',K.gold][i],`transform="translate(${700+x} ${672+y}) rotate(${a})"`)).join('');
+const shower=L('M700,-40 V540',K.steelD,26)+L('M693,-40 V540','#C9D4D9',7)+P('M672,528 H728 L748,560 H652Z',K.steelD)+P('M560,606 C570,556 830,556 840,606Z','url(#kSteel)')+R(552,600,296,20,10,K.steelDD);
+document.getElementById('b').innerHTML=`<defs><linearGradient id="kDesert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1230"/><stop offset=".45" stop-color="#8A3324"/><stop offset=".75" stop-color="#F08A2C"/><stop offset="1" stop-color="#FFC765"/></linearGradient>
+<linearGradient id="kNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070B1E"/><stop offset=".6" stop-color="#14235A"/><stop offset="1" stop-color="#2C5B8C"/></linearGradient>
+<linearGradient id="kDoom" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04110D"/><stop offset=".55" stop-color="#0C3A2B"/><stop offset="1" stop-color="#1E7A50"/></linearGradient>
+<linearGradient id="kStorm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120824"/><stop offset=".6" stop-color="#4A1B6B"/><stop offset="1" stop-color="#C23B6E"/></linearGradient>
+<linearGradient id="kEmber" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16060A"/><stop offset=".6" stop-color="#5C1218"/><stop offset="1" stop-color="#D3422A"/></linearGradient>
+<linearGradient id="kWarm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B1E2B"/><stop offset="1" stop-color="#D98A4A"/></linearGradient>
+<linearGradient id="kSteel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6EDF0"/><stop offset=".5" stop-color="#93A3AB"/><stop offset="1" stop-color="#4B5A63"/></linearGradient>
+<radialGradient id="kGlow"><stop offset="0" stop-color="#FFF3CF" stop-opacity=".95"/><stop offset=".35" stop-color="#FFC765" stop-opacity=".5"/><stop offset="1" stop-color="#FFC765" stop-opacity="0"/></radialGradient>
+<radialGradient id="kCool"><stop offset="0" stop-color="#D9FBFF" stop-opacity=".95"/><stop offset=".4" stop-color="#4FC3FF" stop-opacity=".45"/><stop offset="1" stop-color="#4FC3FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="kLime"><stop offset="0" stop-color="#E9FFD0" stop-opacity=".95"/><stop offset=".4" stop-color="#6BE38A" stop-opacity=".45"/><stop offset="1" stop-color="#6BE38A" stop-opacity="0"/></radialGradient>
+<linearGradient id="kFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".62"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B0620"/><stop offset=".4" stop-color="#2A1158"/><stop offset=".62" stop-color="#5A1E78"/><stop offset=".8" stop-color="#B23A6B"/><stop offset="1" stop-color="#F08A2C"/></linearGradient></defs>`+`<rect width="2560" height="1440" fill="url(#sky)"/>`+star
++at(1370,300,glow(420),{sx:1.6,s:.8})
++at(2130,260,ART.planet({c:'#C8642B',l:'#F2A84B'}),{s:.8})+at(420,240,ART.planet({c:'#2F6FD0',l:'#3AA77A'}),{s:.55})+at(1370,250,ART.ship({}),{s:.75,r:-8})
++hill(1010,'#7A2C4E',5,130)+at(2290,700,ART.worm({}),{s:.92})+at(258,815,ART.robot({}),{s:.72})
++hill(1010,'#4A1B46',8,90)+hill(1180,'#2B1036',9,110)
++at(1330,1200,ART.couch({}),{s:.95})+at(2130,1330,ART.crowd({}),{s:.7})+at(430,1330,ART.crowd({}),{s:.7})+shower+drops+at(690,858,ART.mind({}).replace('<g class="gr"','<g transform="translate(50 -170)"'),{s:.33})
++`<g class="safe"><text class="t" x="905" y="745" font-size="206" textLength="1120" lengthAdjust="spacingAndGlyphs" fill="#170A26" transform="translate(0 9)">SHOWERTHOUGHTS</text><text class="t" x="905" y="745" font-size="206" textLength="1120" lengthAdjust="spacingAndGlyphs" fill="#FFF1D8">SHOWER<tspan fill="#FFC23D">THOUGHTS</tspan></text></g>`
++`<g class="safe"><text class="t" x="908" y="858" font-size="76" textLength="1114" lengthAdjust="spacing" fill="#8FE3FF">THE QUESTIONS MOVIES NEVER ANSWER</text></g>`;
+</script></body></html>
