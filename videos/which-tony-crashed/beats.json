@@ -1,0 +1,376 @@
+{
+ "accent": "#FF6B5A",
+ "seed": 31,
+ "beats": [
+  {
+   "say": "Avengers",
+   "bg": "ember",
+   "text": "SPOILERS!|*TONY STARK*|CRASH LANDS",
+   "ts": 130,
+   "art": [
+    {
+     "k": "mound",
+     "in": "none",
+     "y": 1640,
+     "s": 1.5,
+     "sway": 0
+    },
+    {
+     "k": "smoke",
+     "in": "rise",
+     "x": 330,
+     "y": 1480,
+     "s": 0.9,
+     "at": "crash"
+    },
+    {
+     "k": "shuttle",
+     "in": "drop",
+     "y": 1330,
+     "s": 1.05,
+     "r": 24,
+     "at": "Tony",
+     "do": [
+      [
+       "landing",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But which",
+   "bg": "storm",
+   "text": "*WHICH*|TONY?",
+   "ts": 190,
+   "art": [
+    {
+     "k": "masks",
+     "in": "none",
+     "y": 1230,
+     "s": 1.05,
+     "sway": 0
+    },
+    {
+     "k": "q",
+     "in": "slam",
+     "y": 1230,
+     "s": 1,
+     "at": "Stark",
+     "c": "#FFC94A"
+    }
+   ]
+  },
+  {
+   "say": "Look at",
+   "bg": "night",
+   "text": "LOOK AT|THE *SIDE*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "shuttle",
+     "in": "left",
+     "y": 1240,
+     "s": 0.9,
+     "name": "STARK ?",
+     "sway": 2,
+     "do": [
+      [
+       "side",
+       "grow"
+      ]
+     ],
+     "x": 510
+    }
+   ]
+  },
+  {
+   "say": "It doesn't",
+   "bg": "warm",
+   "text": "NOT *STARK|INDUSTRIES*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "shuttle",
+     "in": "none",
+     "y": 1240,
+     "s": 1.12,
+     "name": "STARK INDUSTRIES",
+     "sway": 2,
+     "x": 520
+    },
+    {
+     "k": "ban",
+     "in": "slam",
+     "y": 1240,
+     "s": 1.25,
+     "at": "Industries",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "It says",
+   "bg": "space",
+   "text": "*STARK|SOLUTIONS*",
+   "ts": 175,
+   "art": [
+    {
+     "k": "shuttle",
+     "in": "right",
+     "y": 1240,
+     "s": 1.14,
+     "name": "STARK SOLUTIONS",
+     "sway": 2,
+     "do": [
+      [
+       "Solutions",
+       "shake"
+      ]
+     ],
+     "x": 520
+    }
+   ]
+  },
+  {
+   "say": "So this",
+   "bg": "ember",
+   "text": "NOT *OUR*|TONY",
+   "ts": 185,
+   "art": [
+    {
+     "k": "man",
+     "in": "rise",
+     "y": 1250,
+     "s": 1.3,
+     "core": 1,
+     "shirt": "#8C2B2B",
+     "do": [
+      [
+       "died",
+       "fall",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He's from",
+   "bg": "space",
+   "text": "EARTH|*1438*",
+   "ts": 210,
+   "art": [
+    {
+     "k": "earths",
+     "in": "pop",
+     "y": 1230,
+     "s": 1.15,
+     "sway": 3,
+     "do": [
+      [
+       "1438",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "and we've",
+   "bg": "night",
+   "text": "WE'VE SEEN|THIS *SHIP*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "eye",
+     "in": "pop",
+     "y": 1130,
+     "s": 1.25
+    },
+    {
+     "k": "shuttle",
+     "in": "left",
+     "y": 1540,
+     "s": 0.6,
+     "at": "ship"
+    }
+   ]
+  },
+  {
+   "say": "It's the",
+   "bg": "ember",
+   "text": "ESCAPING A|*DYING* WORLD",
+   "ts": 150,
+   "art": [
+    {
+     "k": "boom",
+     "in": "none",
+     "x": 400,
+     "y": 1400,
+     "s": 1.15,
+     "do": [
+      [
+       "world",
+       "shake"
+      ]
+     ]
+    },
+    {
+     "k": "shuttle",
+     "in": "left",
+     "x": 640,
+     "y": 1000,
+     "s": 0.62,
+     "r": -28,
+     "at": "escaping"
+    }
+   ]
+  },
+  {
+   "say": "Now remember",
+   "bg": "doom",
+   "text": "REMEMBER|*DOOM?*",
+   "ts": 190,
+   "art": [
+    {
+     "k": "mask",
+     "in": "rise",
+     "y": 1240,
+     "s": 1.4,
+     "do": [
+      [
+       "Doom",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "he has",
+   "bg": "doom",
+   "text": "*THOUSANDS*|OF TONYS",
+   "ts": 160,
+   "art": [
+    {
+     "k": "masks",
+     "in": "none",
+     "y": 1260,
+     "s": 1.1,
+     "sway": 0,
+     "do": [
+      [
+       "thousands",
+       "drop",
+       0.9
+      ]
+     ]
+    },
+    {
+     "k": "mask",
+     "in": "rise",
+     "y": 1330,
+     "s": 0.9,
+     "at": "Starks"
+    }
+   ]
+  },
+  {
+   "say": "So did",
+   "bg": "storm",
+   "text": "DID HE|*MISS* ONE?",
+   "ts": 175,
+   "art": [
+    {
+     "k": "tablet",
+     "in": "rise",
+     "x": 300,
+     "y": 1350,
+     "s": 0.75,
+     "lines": 3
+    },
+    {
+     "k": "tablet",
+     "in": "rise",
+     "x": 790,
+     "y": 1350,
+     "s": 0.75,
+     "lines": 3
+    },
+    {
+     "k": "man",
+     "in": "pop",
+     "x": 545,
+     "y": 1290,
+     "s": 0.72,
+     "at": "miss",
+     "core": 1,
+     "shirt": "#3A4A8C"
+    }
+   ]
+  },
+  {
+   "say": "Or let",
+   "bg": "doom",
+   "text": "OR LET|ONE *GO?*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "mask",
+     "in": "left",
+     "x": 330,
+     "y": 1300,
+     "s": 0.95
+    },
+    {
+     "k": "shuttle",
+     "in": "pop",
+     "x": 700,
+     "y": 1000,
+     "s": 0.55,
+     "r": -20,
+     "do": [
+      [
+       "go",
+       "right",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And nobody",
+   "bg": "night",
+   "text": "IS HE EVEN|A *HERO?*",
+   "ts": 160,
+   "art": [
+    {
+     "k": "man",
+     "in": "rise",
+     "y": 1270,
+     "s": 1.35,
+     "core": 1,
+     "shirt": "#26313A",
+     "do": [
+      [
+       "hero",
+       "shake"
+      ]
+     ]
+    },
+    {
+     "k": "q",
+     "in": "pop",
+     "x": 880,
+     "y": 1010,
+     "s": 0.5,
+     "at": "hero",
+     "c": "#FF6B5A"
+    }
+   ]
+  }
+ ]
+}

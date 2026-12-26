@@ -1,0 +1,440 @@
+{
+ "accent": "#FFC94A",
+ "seed": 44,
+ "beats": [
+  {
+   "say": "The new",
+   "bg": "night",
+   "text": "THE NEW FILM|*WERWULF*",
+   "ts": 150,
+   "art": [
+    {
+     "k": "moon",
+     "in": "none",
+     "x": 780,
+     "y": 960,
+     "s": 0.6,
+     "sway": 0
+    },
+    {
+     "k": "wolf",
+     "in": "none",
+     "y": 1360,
+     "s": 1.25,
+     "do": [
+      [
+       "Werwulf",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "is set",
+   "bg": "night",
+   "text": "THE *MIDDLE|AGES*",
+   "ts": 185,
+   "art": [
+    {
+     "k": "village",
+     "in": "rise",
+     "y": 1330,
+     "s": 1.1,
+     "sway": 0,
+     "do": [
+      [
+       "Middle",
+       "shake",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So did",
+   "bg": "ember",
+   "text": "DID THEY|*BELIEVE* IT?",
+   "ts": 165,
+   "art": [
+    {
+     "k": "crowd",
+     "in": "rise",
+     "y": 1500,
+     "s": 1.1,
+     "sway": 2,
+     "do": [
+      [
+       "believe",
+       "shake"
+      ]
+     ]
+    },
+    {
+     "k": "wolf",
+     "in": "slam",
+     "y": 1020,
+     "s": 0.62,
+     "at": "werewolves"
+    }
+   ]
+  },
+  {
+   "say": "Some serious",
+   "bg": "warm",
+   "text": "*SOME* DID",
+   "ts": 200,
+   "art": [
+    {
+     "k": "monk",
+     "in": "left",
+     "x": 320,
+     "y": 1350,
+     "s": 0.95,
+     "robe": "#5B4636"
+    },
+    {
+     "k": "monk",
+     "in": "right",
+     "x": 770,
+     "y": 1380,
+     "s": 0.95,
+     "at": "ones",
+     "robe": "#3E4A6E"
+    }
+   ]
+  },
+  {
+   "say": "About eight",
+   "bg": "storm",
+   "text": "*800* YEARS|AGO",
+   "ts": 190,
+   "art": [
+    {
+     "k": "scroll",
+     "x": 540,
+     "y": 1200,
+     "s": 1.15,
+     "do": [
+      [
+       "scholar",
+       "slideL",
+       0.5
+      ]
+     ],
+     "in": "drop"
+    },
+    {
+     "k": "monk",
+     "x": 700,
+     "y": 1400,
+     "s": 1.05,
+     "robe": "#3E4A6E",
+     "at": "scholar",
+     "in": "right"
+    }
+   ]
+  },
+  {
+   "say": "told an",
+   "bg": "ember",
+   "text": "HE TOLD AN|*EMPEROR*",
+   "ts": 170,
+   "art": [
+    {
+     "k": "emperor",
+     "in": "rise",
+     "y": 1310,
+     "s": 1.25,
+     "do": [
+      [
+       "emperor",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "that men",
+   "bg": "night",
+   "text": "MEN BECOME|*WOLVES*",
+   "ts": 165,
+   "art": [
+    {
+     "k": "man",
+     "in": "none",
+     "y": 1270,
+     "s": 1.3,
+     "shirt": "#5B4636",
+     "do": [
+      [
+       "turn",
+       "hide",
+       0.4
+      ]
+     ]
+    },
+    {
+     "k": "wolf",
+     "in": "pop",
+     "y": 1270,
+     "s": 1.25,
+     "at": "wolves"
+    }
+   ]
+  },
+  {
+   "say": "One changed",
+   "bg": "space",
+   "text": "THE *NEW*|MOON",
+   "ts": 200,
+   "art": [
+    {
+     "k": "moon",
+     "in": "pop",
+     "x": 540,
+     "y": 1240,
+     "s": 1.35,
+     "dark": 1,
+     "sway": 0,
+     "do": [
+      [
+       "new",
+       "grow",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "not the",
+   "bg": "night",
+   "text": "NOT THE|*FULL* MOON",
+   "ts": 175,
+   "art": [
+    {
+     "k": "moon",
+     "in": "rise",
+     "x": 540,
+     "y": 1240,
+     "s": 1.3,
+     "sway": 0
+    },
+    {
+     "k": "ban",
+     "in": "slam",
+     "y": 1240,
+     "s": 1.4,
+     "at": "full",
+     "sway": 0
+    }
+   ]
+  },
+  {
+   "say": "And Gerald",
+   "bg": "warm",
+   "text": "*GERALD*|OF WALES",
+   "ts": 190,
+   "art": [
+    {
+     "k": "book",
+     "in": "pop",
+     "y": 1280,
+     "s": 1.3,
+     "do": [
+      [
+       "wrote",
+       "shake",
+       0.5
+      ]
+     ]
+    },
+    {
+     "k": "quill",
+     "in": "drop",
+     "x": 820,
+     "y": 1130,
+     "s": 0.7,
+     "at": "wrote"
+    }
+   ]
+  },
+  {
+   "say": "a priest",
+   "bg": "night",
+   "text": "A *TALKING*|WOLF",
+   "ts": 180,
+   "art": [
+    {
+     "k": "trees",
+     "in": "none",
+     "y": 1200,
+     "s": 1.1,
+     "sway": 0
+    },
+    {
+     "k": "monk",
+     "in": "left",
+     "x": 260,
+     "y": 1480,
+     "s": 0.75,
+     "cross": 1,
+     "scared": 1
+    },
+    {
+     "k": "wolf",
+     "in": "right",
+     "x": 760,
+     "y": 1420,
+     "s": 0.85,
+     "at": "talking",
+     "talk": 1,
+     "do": [
+      [
+       "wolf",
+       "shake"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It asked",
+   "bg": "ember",
+   "text": "BLESS A *DYING*|SHE WOLF",
+   "ts": 140,
+   "art": [
+    {
+     "k": "wolf",
+     "in": "none",
+     "y": 1400,
+     "s": 1.05,
+     "sway": 2,
+     "do": [
+      [
+       "dying",
+       "tilt",
+       0.8
+      ]
+     ]
+    },
+    {
+     "k": "monk",
+     "in": "rise",
+     "x": 200,
+     "y": 1640,
+     "s": 0.55,
+     "at": "bless",
+     "cross": 1
+    }
+   ]
+  },
+  {
+   "say": "Then it",
+   "bg": "storm",
+   "text": "UNDER THE|*SKIN...*",
+   "ts": 180,
+   "art": [
+    {
+     "k": "oldwoman",
+     "in": "none",
+     "y": 1290,
+     "s": 1.15,
+     "sway": 0
+    },
+    {
+     "k": "wolf",
+     "in": "none",
+     "y": 1230,
+     "s": 1.5,
+     "sway": 0,
+     "do": [
+      [
+       "pulled",
+       "up",
+       1.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Underneath",
+   "bg": "warm",
+   "text": "AN OLD|*WOMAN*",
+   "ts": 195,
+   "art": [
+    {
+     "k": "oldwoman",
+     "in": "none",
+     "y": 1440,
+     "s": 1.02,
+     "sway": 2
+    },
+    {
+     "k": "pelt",
+     "in": "pop",
+     "y": 1460,
+     "s": 1.2,
+     "sway": 2,
+     "do": [
+      [
+       "woman",
+       "shake",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Not a",
+   "bg": "ember",
+   "text": "MONSTER IN|A PERSON?",
+   "ts": 165,
+   "art": [
+    {
+     "k": "man",
+     "in": "pop",
+     "x": 540,
+     "y": 1290,
+     "s": 1.35,
+     "shirt": "#33261F"
+    },
+    {
+     "k": "wolf",
+     "in": "rise",
+     "x": 540,
+     "y": 1700,
+     "s": 0.42,
+     "at": "monster"
+    }
+   ]
+  },
+  {
+   "say": "A person",
+   "bg": "space",
+   "text": "OR A *PERSON*|IN A WOLF?",
+   "ts": 155,
+   "art": [
+    {
+     "k": "wolf",
+     "in": "pop",
+     "y": 1260,
+     "s": 1.4
+    },
+    {
+     "k": "oldwoman",
+     "in": "rise",
+     "x": 540,
+     "y": 1690,
+     "s": 0.42,
+     "at": "inside"
+    }
+   ]
+  }
+ ]
+}
