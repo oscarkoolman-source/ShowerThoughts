@@ -1,0 +1,3 @@
+- Paul, blinded, walks into the desert; his soldiers search and cannot find him; Irulan's record says he died as a man rather than a god; his body is never shown: https://www.inverse.com/entertainment/dune-3-ending-explained (read)
+- Fremen law: a blinded warrior gives himself to Shai-Hulud, the sandworm; no death on screen; the book Children of Dune showed he lived on: https://nerdist.com/article/dune-part-three-ending-explained-what-happens-to-paul-atreides/ (read)
+- The Preacher comes out of the desert, rejects the religion around Paul, and is revealed to be Paul: https://en.wikipedia.org/wiki/Paul_Atreides (read)

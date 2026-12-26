@@ -1,0 +1,4 @@
+- A small spacecraft crash-lands on the new world with a version of Stark from Earth-1438 who escaped an incursion, in a Stark Solutions ship: https://en.wikipedia.org/wiki/Avengers:_Doomsday (read)
+- "Stark Solutions" is printed on the side; the shuttle got away at the start of the film; whether he is heroic is open: https://comicbook.com/movies/feature/doomsdays-final-scene-just-set-up-a-more-comic-book-accurate-tony-stark/ (read)
+- Same ship as the one fleeing an incursion in the opening; very unlikely to be the Tony who died in Endgame; perhaps one Doom missed (theory, so the script asks it as a question): https://bamsmackpow.com/avengers-doomsday-ending-post-credits-scene-explained-tony-stark-returns-battleworld (read)
+- Doom says he has killed thousands of Tony Starks: https://www.yahoo.com/entertainment/movies/articles/avengers-doomsdays-biggest-unanswered-questions-171800896.html (read for an earlier video)

@@ -1,0 +1,4 @@
+- Gervase of Tilbury (about 1150 to 1220) wrote for the emperor Otto IV that men turn into wolves by the cycles of the moon; Chaucevaire changed at the new moon; many medieval werewolves wear the wolf as a skin: https://www.medievalists.net/2019/10/5-things-you-might-not-know-about-medieval-werewolves/ (read)
+- Gerald of Wales: a priest meets a talking wolf, is asked to bless a dying she-wolf, and an old woman is seen under the skin: https://en.wikipedia.org/wiki/Werewolves_of_Ossory (read)
+- Werwulf is set in medieval England; in US cinemas from 25 December 2026: https://en.wikipedia.org/wiki/Werwulf (read)
+- "Some" people: these are two writers, not proof of what everyone thought. The script says so.
