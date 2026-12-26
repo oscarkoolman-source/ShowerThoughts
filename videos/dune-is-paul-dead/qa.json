@@ -1,0 +1,78 @@
+{
+ "pass": true,
+ "sha256": "59767a2f70d26265771c0f136d8ca6dae56c913a8c4b1529206d90eaf483bcc2",
+ "title": "Did Paul Really Die in the Desert? Dune: Part Three (Spoilers) | elevenlabs.io",
+ "checks": [
+  {
+   "name": "size 1080×1920",
+   "pass": true,
+   "got": "1080×1920"
+  },
+  {
+   "name": "30 fps",
+   "pass": true,
+   "got": "30/1"
+  },
+  {
+   "name": "under 60 s",
+   "pass": true,
+   "got": 38.866667
+  },
+  {
+   "name": "ends just after the voice",
+   "pass": true,
+   "got": "38.866667 against 37.250612"
+  },
+  {
+   "name": "under 95 MB",
+   "pass": true,
+   "got": 16799622
+  },
+  {
+   "name": "has sound",
+   "pass": true
+  },
+  {
+   "name": "script within budget",
+   "pass": true,
+   "got": 509
+  },
+  {
+   "name": "three sources or more",
+   "pass": true,
+   "got": 3
+  },
+  {
+   "name": "says it is unofficial",
+   "pass": true
+  },
+  {
+   "name": "title",
+   "pass": true,
+   "got": "Did Paul Really Die in the Desert? Dune: Part Three (Spoilers) | elevenlabs.io"
+  },
+  {
+   "name": "description with a source and AI voice note",
+   "pass": true,
+   "got": 668
+  },
+  {
+   "name": "no black gaps",
+   "pass": true
+  },
+  {
+   "name": "nothing stands still for 2.5 s",
+   "pass": true
+  },
+  {
+   "name": "voice is loud enough",
+   "pass": true,
+   "got": -20.1
+  },
+  {
+   "name": "the voice says the script",
+   "pass": true,
+   "got": "0.99 Irulan"
+  }
+ ]
+}
